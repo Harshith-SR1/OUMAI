@@ -1,0 +1,72 @@
+[
+    {
+        "id": "EP-101",
+        "title": "Engineering Physics",
+        "author": "Dr. B. Bhattacharya",
+        "mastery": 85,
+        "tags": [
+            "B.Tech 1st Year",
+            "Core"
+        ],
+        "color": "from-blue-600 to-indigo-900",
+        "url": "/vault/physics_v1.pdf"
+    },
+    {
+        "id": "PY-202",
+        "title": "Python Basics",
+        "author": "Guido van Rossum",
+        "mastery": 92,
+        "tags": [
+            "B.Tech 1st Year",
+            "Essential"
+        ],
+        "color": "from-cyan-500 to-blue-800",
+        "url": "/vault/python_core.pdf"
+    },
+    {
+        "id": "AA-303",
+        "title": "Advanced Algorithms",
+        "author": "Cormen et al.",
+        "mastery": 12,
+        "tags": [
+            "B.Tech 3rd Year",
+            "Advanced"
+        ],
+        "color": "from-purple-600 to-indigo-950",
+        "url": "/vault/clrs_adv.pdf"
+    },
+    {
+        "id": "DS-201",
+        "title": "Data Structures",
+        "author": "Weiss",
+        "mastery": 64,
+        "tags": [
+            "B.Tech 2nd Year",
+            "Academic"
+        ],
+        "color": "from-emerald-600 to-teal-900",
+        "url": "/vault/ds_weiss.pdf"
+    },
+    {
+        "id": "SD-401",
+        "title": "System Design",
+        "author": "Alex Xu",
+        "mastery": 5,
+        "tags": [
+            "Placement Readiness"
+        ],
+        "color": "from-amber-600 to-orange-950",
+        "url": "/vault/system_design.pdf"
+    },
+    {
+        "id": "MB-100",
+        "title": "Board Prep: Math",
+        "author": "NCERT Official",
+        "mastery": 0,
+        "tags": [
+            "Grade 10 Board Exams"
+        ],
+        "color": "from-rose-600 to-red-950",
+        "url": "/vault/math_board.pdf"
+    }
+]

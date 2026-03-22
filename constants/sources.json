@@ -1,0 +1,23 @@
+{
+    "vitality_triage": {
+        "id": "WHO-2026-T",
+        "title": "WHO International Triage Protocol v4.2 (2026)",
+        "author": "World Health Organization",
+        "year": "2026",
+        "snippet": "Standardized clinical assessment for non-emergency medical consultation. Sections 4.2.1 through 4.2.8 define algorithmically mapped diagnostic paths for acute symptom reporting."
+    },
+    "architect_roadmap": {
+        "id": "NSC-2025-R",
+        "title": "NASSCOM IT Skills & Career Roadmap 2025-2030",
+        "author": "NASSCOM Digital Talent Core",
+        "year": "2025",
+        "snippet": "Defining high-demand skill clusters for software engineering roles, categorized by Tier-1 industry requirements and emerging technologies including Cloud, AI, and DevOps."
+    },
+    "architect_resume": {
+        "id": "ATS-G-2026",
+        "title": "Universal ATS Logic & Resume Quantifiability Standards",
+        "author": "Global Recruitment Standards Agency",
+        "year": "2026",
+        "snippet": "Document outlining high-ROI resume components. Identifies numeric results and quantifiable impact as primary filters for top-tier technology hiring pipelines."
+    }
+}
